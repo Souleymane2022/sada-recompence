@@ -259,7 +259,7 @@ export default function Certificate({
             whiteSpace: 'nowrap',
           }}
         >
-          Smart Africa Youth Tchad
+          Smart Africa Youth Chapter Tchad
         </div>
       </div>
 
