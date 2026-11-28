@@ -242,17 +242,17 @@ export default function Certificate({
         }}
       >
         <img
-          src={saLogo}
-          alt="Smart Africa"
+          src={sadaLogo}
+          alt="SADA"
           style={{ height: 85, objectFit: 'contain' }}
-          crossOrigin={saLogo?.startsWith('data:') ? undefined : 'anonymous'}
+          crossOrigin={sadaLogo?.startsWith('data:') ? undefined : 'anonymous'}
         />
 
         <img
-          src={sadaLogo}
-          alt="Smart Africa Digital Academy"
-          style={{ height: 52, objectFit: 'contain' }}
-          crossOrigin={sadaLogo?.startsWith('data:') ? undefined : 'anonymous'}
+          src={saLogo}
+          alt="Smart Africa Youth Tchad"
+          style={{ height: 85, objectFit: 'contain' }}
+          crossOrigin={saLogo?.startsWith('data:') ? undefined : 'anonymous'}
         />
       </div>
 

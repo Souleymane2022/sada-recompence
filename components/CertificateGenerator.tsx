@@ -20,7 +20,7 @@ import { exportAsPDF, exportAsPNG } from '@/lib/exportCertificate';
 const CERT_W = 1123;
 const CERT_H = 794;
 
-const DEFAULT_SA_LOGO  = '/logos/official-smart-africa.png';
+const DEFAULT_SA_LOGO  = '/logos/smart-africa-youth-tchad.svg';
 const DEFAULT_SADA_LOGO = '/logos/official-sada.jpg';
 
 const DEFAULT_DATA: CertificateData = {
@@ -329,8 +329,8 @@ export default function CertificateGenerator() {
                 <h4 className="text-sm font-black text-slate-800 uppercase tracking-widest mb-1">Qualité de Rendu</h4>
                 <p className="text-xs text-slate-500 max-w-sm">Pour une qualité optimale lors de l&apos;export, utilisez des fichiers PNG haute résolution plutôt que les SVGs par défaut.</p>
               </div>
-              <LogoUploadBox label="Smart Africa" current={saLogo} onChange={setSaLogo} />
-              <LogoUploadBox label="SADA Digital Academy" current={sadaLogo} onChange={setSadaLogo} />
+              <LogoUploadBox label="SADA (gauche)" current={sadaLogo} onChange={setSadaLogo} />
+              <LogoUploadBox label="Smart Africa Youth Tchad (droite)" current={saLogo} onChange={setSaLogo} />
             </div>
           </motion.div>
         )}
