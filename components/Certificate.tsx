@@ -192,7 +192,6 @@ export default function Certificate({
   data, 
   scale = 1, 
   id = 'certificate-render', 
-  saLogo = '/logos/official-smart-africa.png', 
   sadaLogo = '/logos/official-sada.jpg' 
 }: Props) {
   const lang = data.language;
@@ -248,12 +247,20 @@ export default function Certificate({
           crossOrigin={sadaLogo?.startsWith('data:') ? undefined : 'anonymous'}
         />
 
-        <img
-          src={saLogo}
-          alt="Smart Africa Youth Tchad"
-          style={{ height: 85, objectFit: 'contain' }}
-          crossOrigin={saLogo?.startsWith('data:') ? undefined : 'anonymous'}
-        />
+        <div
+          style={{
+            height: 85,
+            display: 'flex',
+            alignItems: 'center',
+            fontSize: 26,
+            fontWeight: 800,
+            color: '#1B3A6B',
+            letterSpacing: 0.5,
+            whiteSpace: 'nowrap',
+          }}
+        >
+          Smart Africa Youth Tchad
+        </div>
       </div>
 
       {/* ── BODY ── */}
